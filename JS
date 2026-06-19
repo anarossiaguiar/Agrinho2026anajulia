@@ -1,0 +1,17 @@
+// Seleção dos elementos do menu DOM
+const menuToggle = document.getElementById('mobile-menu');
+const navMenu = document.querySelector('.nav-menu');
+
+// Alterna as classes CSS para abrir/fechar o menu mobile ao clicar no botão hambúrguer
+menuToggle.addEventListener('click', () => {
+    menuToggle.classList.toggle('active');
+    navMenu.classList.toggle('active');
+});
+
+// Garante que o menu feche automaticamente quando o usuário clicar em um link de ancoragem
+document.querySelectorAll('.nav-menu a').forEach(link => {
+    link.addEventListener('click', () => {
+        menuToggle.classList.remove('active');
+        navMenu.classList.remove('active');
+    });
+});

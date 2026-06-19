@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte - Sustentabilidade e Inovação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Agro<span>Forte</span></div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#pilares">Inovação</a></li>
+                <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Inovação, Responsabilidade e Desenvolvimento Sustentável</h1>
+            <p>Unindo produtividade e respeito ao meio ambiente para garantir o futuro das próximas gerações.</p>
+            <a href="#sustentabilidade" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section class="container" id="pilares">
+        <h2 class="section-title">Tecnologia & Eficiência</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-icon">🚜</div>
+                <h3>Agricultura de Precisão</h3>
+                <p>Otimização da produção mapeando dados específicos do solo para aplicar insumos no local correto e na quantidade exata.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📡</div>
+                <h3>Monitoramento Inteligente</h3>
+                <p>Sensores avançados que analisam a umidade, temperatura e saúde da lavoura em tempo real, evitando desperdícios.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h3>Gestão de Recursos</h3>
+                <p>Sistemas integrados para gerenciar dados agrícolas, reduzindo custos operacionais e maximizando os lucros de forma limpa.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section" id="sustentabilidade">
+        <div class="container about-content">
+            <div class="about-text">
+                <h2 class="section-title" style="text-align: left; margin-bottom: 1.5rem; padding-bottom: 0;">Compromisso com o Amanhã</h2>
+                <p>O agronegócio desempenha um papel fundamental no crescimento econômico e na segurança alimentar. Para continuar avançando, o setor precisa unir produtividade, inovação e responsabilidade socioambiental.</p>
+                <p>Práticas sustentáveis, como a <strong>conservação do solo</strong>, o <strong>uso racional da água</strong> e a <strong>preservação da biodiversidade</strong>, fortalecem a competitividade do setor e garantem recursos para as futuras gerações.</p>
+                <p>Dessa forma, um agro forte é aquele que promove o desenvolvimento econômico, gera empregos e renda, ao mesmo tempo em que respeita o meio ambiente e contribui para uma sociedade mais justa.</p>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1592417817098-8f3d6eb18865?auto=format&fit=crop&w=600&q=80" alt="Plantação jovem sustentável">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Agro Forte. Desenvolvido com foco no futuro sustentável.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
